@@ -1,0 +1,1796 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2a43">
+<title>Gabriel Store | Divulgação e Conteúdo</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22%230f766e%22/%3E%3Cg%20class%3D%22gl-bag%22%3E%3Cpath%20d%3D%22M23%2024v-5a9%209%200%200%201%2018%200v5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M16%2022h32a3%203%200%200%201%203%202.8l2%2025a4%204%200%200%201-4%204.2H15a4%204%200%200%201-4-4.2l2-25a3%203%200%200%201%203-2.8z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20class%3D%22gl-g%22%20pathLength%3D%22100%22%20d%3D%22M38%2032.5a8.5%208.5%200%201%200%202.5%206H33%22%20fill%3D%22none%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0b0d;--panel:#151519;--red:#ed1c24;--muted:#b8b8c0;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+header{position:sticky;top:0;z-index:5;background:#101013ed;border-bottom:1px solid #29292f;backdrop-filter:blur(10px)}
+.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-weight:900;letter-spacing:1px;font-size:1.15rem}.logo span{color:var(--red)}
+.cartbtn,.btn{border:0;border-radius:12px;background:var(--red);color:white;padding:12px 16px;font-weight:800;cursor:pointer}
+.hero{padding:52px 0 36px;background:radial-gradient(ellipse at 85% 15%,#681015 0,transparent 42%),linear-gradient(135deg,#17171b,#09090a)}
+.tag{display:inline-block;border:1px solid #742329;color:#ff7378;border-radius:99px;padding:5px 11px;font-size:.78rem;font-weight:800;letter-spacing:.8px}
+h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.04;margin:17px 0 12px;max-width:720px}
+.hero p{color:var(--muted);max-width:600px;margin:0 0 22px}
+section{padding:34px 0}.section-title{font-size:1.6rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px}
+.card{background:var(--panel);border:1px solid #29292f;border-radius:18px;padding:18px;display:flex;flex-direction:column;min-height:220px}
+.icon{font-size:1.8rem}.card h3{margin:10px 0 5px}.card p{color:var(--muted);font-size:.92rem;margin:0 0 18px;flex:1}
+.card .btn{width:100%}.notice{background:#211316;border:1px solid #61242a;color:#f2c5c7;border-radius:14px;padding:14px;font-size:.9rem}
+#cart{background:var(--panel);border:1px solid #29292f;border-radius:18px;padding:18px}
+.cartline{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #303037}
+.cartline button{background:transparent;border:1px solid #555;color:white;border-radius:8px;padding:4px 8px}
+form{grid-template-columns:minmax(0,1fr);display:grid;gap:12px;margin-top:16px}label{font-weight:700;font-size:.9rem}input,textarea,select{width:100%;padding:13px;border-radius:10px;border:1px solid #393940;background:#0d0d10;color:white;font:inherit}textarea{min-height:90px;resize:vertical}
+footer{border-top:1px solid #29292f;padding:24px 0;color:var(--muted);font-size:.85rem}
+.small{font-size:.82rem;color:var(--muted)}.empty{color:var(--muted)}
+[hidden]{display:none!important}
+a.logo{color:#fff;text-decoration:none}a.btn{display:inline-block;text-decoration:none;text-align:center}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+.tile{display:flex;flex-direction:column;gap:3px;padding:16px;border-radius:16px;background:#1b1b21;border:1px solid #33333b;color:#fff;text-decoration:none;transition:.2s}
+.tile span{font-size:1.7rem}.tile small{color:var(--muted)}.tile:hover{border-color:var(--red);transform:translateY(-3px)}
+.discord{background:#5865F2}.back{background:#333;margin-bottom:18px}
+.price{font-size:1.7rem;font-weight:900;color:#ff4545;margin:0 0 14px}
+.card{transition:.2s}.card:hover{border-color:#742329}.card img{width:100%;height:auto;border-radius:12px}
+.btn:hover,.cartbtn:hover{filter:brightness(1.12)}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.steps{padding-left:22px;color:var(--muted)}.steps b{color:#fff}.steps li{margin-bottom:8px}
+footer{overflow-wrap:anywhere}.cartline span{overflow-wrap:anywhere}
+#toast{position:fixed;left:50%;bottom:16px;transform:translate(-50%,150%);visibility:hidden;width:min(420px,92%);display:flex;justify-content:space-between;gap:12px;background:#fff;color:#111;border-radius:14px;padding:14px 16px;font-weight:700;transition:.25s;z-index:10}
+#toast.on{transform:translate(-50%,0);visibility:visible}#toast a{color:#b5121b}
+@media(max-width:700px){.menu{grid-template-columns:1fr 1fr}.hero{padding:32px 0 24px}}
+.sendbox{display:grid;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere;gap:10px;padding:14px;border:2px solid #fff;border-radius:14px}
+.filters{display:grid;gap:10px;margin:14px 0}#all .tag{align-self:flex-start;margin-bottom:8px}
+details{margin:0 0 14px}summary{cursor:pointer;font-weight:700;padding:6px 0}details p{margin:6px 0 0}
+/* TEMA CLARO (azul-marinho e verde-azulado). Apague este bloco para voltar ao preto e vermelho. */
+:root{--bg:#f4f7f9;--panel:#fff;--red:#0f766e;--muted:#565a6e;--white:#1d2033}
+body{color:#1d2033}
+header{background:#0f766e;border-color:#0f766e}a.logo,.logo span{color:#fff}.cartbtn{background:#fff;color:#0f766e}
+.hero{background:linear-gradient(160deg,#dcebf0,#f4f7f9)}.tag{border-color:#bcdcd8;color:#0f766e}
+.card,#cart,.tile{background:#fff;border-color:#e1e2ee;box-shadow:0 4px 14px #1d203314;color:#1d2033}
+.card:hover,.tile:hover{border-color:#0f766e}.steps b{color:#1d2033}
+.price{color:#0f766e}.card .price{position:absolute;top:16px;right:16px;margin:0;font-size:1.25rem;text-align:right}
+.card{position:relative;min-height:0}.card h3{padding-right:92px}.card .price::before{content:"PREÇO";display:block;font-size:.65rem;color:#565a6e}
+#all .card .price,.card .price{max-width:45%}
+input,textarea,select{background:#fff;color:#1d2033;border-color:#cfd1e2}
+.notice{background:#eef7f6;border-color:#bcdcd8;color:#134e4a}
+.btn.back{background:#e1e2ee!important;color:#1d2033}.cartline{border-color:#e1e2ee}.cartline button{color:#1d2033;border-color:#b9bbcd}
+footer{border-color:#e1e2ee}footer a{color:#0f766e!important}
+#copy{background:#55586b!important}.sendbox{border-color:#0f766e}
+#toast{background:#1d2033;color:#fff}#toast a{color:#7fe0d2}:focus-visible{outline-color:#f59e0b}
+.group{grid-column:1/-1;font-size:.85rem;text-transform:uppercase;letter-spacing:.5px;color:#565a6e;margin:12px 0 0}
+a.logo{display:flex;align-items:center;gap:9px;min-width:0}.logo-mark{width:38px;height:38px;flex:none}
+@media(max-width:380px){a.logo{font-size:.95rem;gap:7px}.logo-mark{width:32px;height:32px}}
+.gl-bag{transform-box:view-box;transform-origin:32px 15px;animation:gl-drop .7s cubic-bezier(.3,1.5,.5,1) both,gl-swing 4s ease-in-out 1.8s infinite}
+.gl-g{stroke-dasharray:100;animation:gl-draw .8s ease-out .6s both}
+@keyframes gl-drop{from{opacity:0;transform:translateY(-18px) scale(.6)}to{opacity:1;transform:none}}
+@keyframes gl-draw{from{stroke-dashoffset:100;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes gl-swing{0%,60%,100%{transform:rotate(0)}68%{transform:rotate(9deg)}76%{transform:rotate(-7deg)}84%{transform:rotate(4deg)}92%{transform:rotate(-2deg)}}
+@media (prefers-reduced-motion:reduce){.gl-bag,.gl-g{animation:none}}
+
+/* VISUAL PROFISSIONAL */
+body{-webkit-font-smoothing:antialiased}
+header{background:#0f2a43;border-color:#0f2a43;box-shadow:0 2px 16px #0f2a4333}
+.cartbtn{color:#0f2a43}
+.hero{background:radial-gradient(ellipse at 90% 0,#0f766e99,transparent 55%),linear-gradient(160deg,#0f2a43,#0b1f33);color:#fff;padding:48px 0 40px}
+.hero p{color:#c9d8e4;font-size:1.05rem}.hero .tag{color:#7fe0d2;border-color:#ffffff33;background:#ffffff0d}
+h1{letter-spacing:-.8px;text-wrap:balance}.section-title{letter-spacing:-.4px}
+.hero .tile{border-color:transparent;box-shadow:0 6px 20px #0003}
+.hero .tile:first-child{border-color:#2dd4bf!important}.hero .tile:hover{border-color:#2dd4bf}
+.hero .btn.back{background:#ffffff14!important;color:#fff;border:1px solid #ffffff33}
+.btn,.cartbtn{border-radius:10px;transition:filter .18s,transform .18s}.btn:hover{transform:translateY(-1px)}
+.card,#cart,.tile{border-radius:14px;box-shadow:0 1px 3px #0f2a4314,0 8px 24px #0f2a430d}
+.steps{list-style:none;padding:0;counter-reset:p;display:grid;gap:12px}
+.steps li{counter-increment:p;position:relative;background:#fff;border:1px solid #e1e2ee;border-radius:14px;padding:14px 16px 14px 58px;margin:0}
+.steps li::before{content:counter(p);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#0f766e;color:#fff;font-weight:800}
+footer{background:#0f2a43;border:0;color:#c9d8e4;margin-top:28px}footer a{color:#fff!important}
+@media (prefers-reduced-motion:reduce){.btn:hover,.tile:hover{transform:none}}
+@media(min-width:900px){.menu{grid-template-columns:repeat(3,1fr)}.hero .tile:first-child{flex-direction:row;align-items:center;gap:12px}}
+.menu .tile:last-child{grid-column:span 2}
+/* ANIMAÇÕES DE ENTRADA */
+#intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0f2a43;color:#fff;cursor:pointer;animation:intro-out .35s ease 1.5s forwards}
+.intro-logo{width:112px;height:112px}
+#intro b{font-size:1.5rem;letter-spacing:3px;animation:sobe .5s ease .7s backwards}
+@keyframes intro-out{to{opacity:0;visibility:hidden}}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .tag,.hero h1,.hero p,.hero .tile,.hero .btn{animation:sobe .55s ease backwards;animation-delay:calc(var(--espera,0s) + var(--ordem,0s))}
+.hero h1{--ordem:.08s}.hero p{--ordem:.16s}.hero .btn{--ordem:.7s}
+.tile:nth-child(1){--ordem:.24s}.tile:nth-child(2){--ordem:.31s}.tile:nth-child(3){--ordem:.38s}.tile:nth-child(4){--ordem:.45s}.tile:nth-child(5){--ordem:.52s}.tile:nth-child(6){--ordem:.59s}
+.com-intro{--espera:1.45s}
+@media (prefers-reduced-motion:reduce){#intro{display:none}.hero .tag,.hero h1,.hero p,.hero .tile,.hero .btn{animation:none}}
+.destaque{max-width:560px}.destaque .card{border:2px solid #0f766e}
+.faq details{background:#fff;border:1px solid #e1e2ee;border-radius:14px;padding:6px 16px;margin:0 0 10px}.faq details p{color:#565a6e;margin:4px 0 12px}.faq a{color:#0f766e}
+.card p.estoque{flex:none;margin:0 0 10px;font-size:.82rem;font-weight:800;color:#0f766e}.card p.estoque.fora{color:#b91c1c}.btn:disabled{background:#9aa0ad;cursor:not-allowed;transform:none}
+.card p.prazo{flex:none;margin:0 0 4px;font-size:.82rem;font-weight:700;color:#1d2033}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="intro-logo" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#fff"/><g class="gl-bag"><path d="M23 24v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/><path d="M16 22h32a3 3 0 0 1 3 2.8l2 25a4 4 0 0 1-4 4.2H15a4 4 0 0 1-4-4.2l2-25a3 3 0 0 1 3-2.8z" fill="#0f766e"/><path class="gl-g" pathLength="100" d="M38 32.5a8.5 8.5 0 1 0 2.5 6H33" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg><b>GABRIEL STORE</b></div>
+<script>
+// abertura: só na primeira entrada da visita, na página inicial; toque para pular
+(function(){
+  const intro=document.getElementById('intro'), root=document.documentElement;
+  let visto=false;
+  try{visto=sessionStorage.getItem('gs-intro')==='1';sessionStorage.setItem('gs-intro','1');}catch(e){}
+  const inicio=!location.hash||location.hash==='#inicio';
+  if(visto||!inicio||matchMedia('(prefers-reduced-motion: reduce)').matches){intro.remove();return;}
+  root.classList.add('com-intro');
+  const fim=()=>intro.remove();
+  intro.onclick=()=>{root.classList.remove('com-intro');fim();};
+  intro.addEventListener('animationend',e=>{if(e.animationName==='intro-out')fim();});
+})();
+</script>
+<header><div class="wrap nav"><a class="logo" href="#inicio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="logo-mark" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#fff"/><g class="gl-bag"><path d="M23 24v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/><path d="M16 22h32a3 3 0 0 1 3 2.8l2 25a4 4 0 0 1-4 4.2H15a4 4 0 0 1-4-4.2l2-25a3 3 0 0 1 3-2.8z" fill="#0f766e"/><path class="gl-g" pathLength="100" d="M38 32.5a8.5 8.5 0 1 0 2.5 6H33" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg><b>GABRIEL <span>STORE</span></b></a><button class="cartbtn" type="button" onclick="location.hash='pedidos'">🛒 Carrinho (<b id="count">0</b>)</button></div></header>
+<main>
+<div class="hero"><div class="wrap"><span class="tag">INSTAGRAM • TIKTOK • YOUTUBE</span><h1>Melhore seu conteúdo com estratégia.</h1><p>Edição de vídeos, divulgação e kits prontos para organizar suas publicações. Sem seguidores falsos ou bots.</p>
+<nav class="menu" aria-label="Categorias">
+<a class="tile" href="#todos" style="grid-column:1/-1;border-color:var(--red)"><span>🔎</span><b>Buscar serviços</b><small>Veja todos em um só lugar</small></a>
+<a class="tile" href="#servicos-crescimento"><span>📣</span><b>Crescimento</b><small>A partir de R$ 3,00</small></a>
+<a class="tile" href="#curtidas"><span>❤️</span><b>Divulgar publicações</b><small>A partir de R$ 3,00</small></a>
+<a class="tile" href="#servicos"><span>🎬</span><b>Conteúdo</b><small>Reels, artes e kits em PDF</small></a>
+<a class="tile" href="#videos"><span>▶️</span><b>Vídeos</b><small>TikTok, Shorts e miniaturas</small></a>
+<a class="tile" href="#discord"><span>💬</span><b>Discord</b><small>Montagem de servidor</small></a>
+<a class="tile" href="#roblox"><span>🎮</span><b>Roblox</b><small>A partir de R$ 1,00</small></a>
+</nav>
+<a class="btn back" href="#suporte" style="margin:0 8px 8px 0">🛟 Suporte e reembolso</a><a class="btn discord" href="https://discord.gg/wY5qSCw4T" target="_blank" rel="noopener noreferrer">💬 Entrar no Discord</a></div></div>
+<section><div class="wrap"><h2 class="section-title">⭐ Destaque</h2><p class="sub">Kits prontos para planejar suas publicações.</p><div class="destaque"><article class="card"><div class="icon">🎁</div><h3>Combo com os 3 Kits (PDF)</h3><p>Kits para Instagram, TikTok e YouTube. Separados custam R$ 6,00. Enviados para o seu e-mail depois que o pagamento for confirmado. Não garante resultados.</p><div class="price">R$ 5,00</div><button class="btn" onclick="add('Combo com os 3 Kits: Instagram, TikTok e YouTube (PDF) — R$ 5,00')">🛒 Comprar</button></article></div><a class="btn" href="#servicos" style="margin-top:14px">Ver kits separados</a></div></section>
+<section><div class="wrap"><h2 class="section-title">Como funciona</h2><p class="notice">🕐 <b>Atendimento: das 13h às 22h</b> (horário de Brasília)</p><p class="notice">🎁 Você só ganha cupom depois de fazer uma compra.</p><ol class="steps"><li><b>Escolha</b> o serviço e adicione ao carrinho.</li><li><b>Preencha</b> seu nome e envie o pedido por e-mail.</li><li><b>Pague por PIX</b> pelo código Copia e Cola ou pelo QR Code do carrinho, conferindo o recebedor, e anexe o comprovante.</li></ol></div></section>
+<section style="padding-top:0"><div class="wrap faq"><h2 class="section-title">Perguntas frequentes</h2><details><summary>Como faço um pedido?</summary><p>Adicione o serviço ao carrinho, escreva seu nome e envie o pedido por e-mail.</p></details><details><summary>Como eu pago?</summary><p>Por PIX, com o código Copia e Cola ou o QR Code do carrinho. Confira o nome do recebedor e o valor antes de pagar.</p></details><details><summary>E os serviços sem preço?</summary><p>O valor é combinado por e-mail. Pague somente depois do orçamento.</p></details><details><summary>Qual é o prazo e o horário de atendimento?</summary><p>Atendemos das 13h às 22h (horário de Brasília). O prazo é de até 1 hora após a confirmação do pagamento, dentro desse horário. Se a hora não terminar até as 22h, ou se o pagamento for feito fora do atendimento, o pedido é entregue até as 14h do próximo período de atendimento.</p></details><details><summary>Quando recebo meu kit em PDF?</summary><p>No seu e-mail, em até 1 hora após a confirmação do pagamento, no atendimento das 13h às 22h. O envio não é automático.</p></details><details><summary>Vocês garantem seguidores ou curtidas?</summary><p>Não. Não usamos bots nem contas falsas, e nenhum resultado é garantido.</p></details><details><summary>Como uso um cupom?</summary><p>Digite o código no carrinho e toque em Aplicar antes de pagar. Cada cupom vale para um pedido.</p></details><details><summary>Posso pedir reembolso?</summary><p>Em compras pela internet, você pode desistir em até 7 dias e pedir o dinheiro de volta. Use a página <a href="#suporte">Suporte e reembolso</a>.</p></details><details><summary>Preciso passar minha senha?</summary><p>Não. Nunca envie senha ou código de acesso.</p></details></div></section>
+<section id="servicos" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a><h2 class="section-title">Conteúdo para seu perfil</h2><p class="sub">Escolha um serviço para adicionar ao seu pedido.</p>
+<div class="grid">
+<article class="card"><div class="icon">🎁</div><h3>Combo com os 3 Kits (PDF)</h3><p>Kits para Instagram, TikTok e YouTube. Separados custam R$ 6,00. Enviados para o seu e-mail depois que o pagamento for confirmado. Não garante resultados.</p><div class="price">R$ 5,00</div><button class="btn" onclick="add('Combo com os 3 Kits: Instagram, TikTok e YouTube (PDF) — R$ 5,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📦</div><h3>Kit de Divulgação para Instagram (PDF)</h3><p>10 legendas, 10 ideias de stories e calendário de 7 dias. Enviado para o seu e-mail depois que o pagamento for confirmado. Não garante resultados.</p><div class="price">R$ 2,00</div><button class="btn" onclick="add('Kit de Divulgação para Instagram (PDF) — R$ 2,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📦</div><h3>Kit de Divulgação para TikTok (PDF)</h3><p>10 legendas, 10 ideias de vídeos e calendário de 7 dias. Enviado para o seu e-mail depois que o pagamento for confirmado. Não garante resultados.</p><div class="price">R$ 2,00</div><button class="btn" onclick="add('Kit de Divulgação para TikTok (PDF) — R$ 2,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📦</div><h3>Kit de Divulgação para YouTube (PDF)</h3><p>10 modelos de título, guia de descrição, miniatura e roteiro e calendário de 7 dias. Enviado para o seu e-mail depois que o pagamento for confirmado. Não garante resultados.</p><div class="price">R$ 2,00</div><button class="btn" onclick="add('Kit de Divulgação para YouTube (PDF) — R$ 2,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📈</div><h3>Plano de crescimento</h3><p>Orientação de conteúdo, público e rotina de publicações para atrair seguidores interessados.</p><button class="btn" onclick="add('Plano de crescimento')">Adicionar ao carrinho</button></article>
+<article class="card"><div class="icon">🎬</div><h3>Edição de Reels</h3><p>Edição de vídeo curto com cortes, legendas e ritmo para apresentar melhor seu conteúdo.</p><button class="btn" onclick="add('Edição de Reels')">Adicionar ao carrinho</button></article>
+<article class="card"><div class="icon">✍️</div><h3>Legendas e ideias</h3><p>Ideias de publicações, chamadas e legendas adequadas ao tema do seu perfil.</p><button class="btn" onclick="add('Legendas e ideias')">Adicionar ao carrinho</button></article>
+<article class="card"><div class="icon">🎨</div><h3>Artes para posts</h3><p>Peças visuais para deixar seu perfil mais organizado e comunicar sua marca.</p><button class="btn" onclick="add('Artes para posts')">Adicionar ao carrinho</button></article>
+</div>
+<p class="notice" style="margin-top:18px">Importante: não vendemos seguidores artificiais, contas falsas, bots ou resultados garantidos. O crescimento depende de vários fatores.</p>
+</div></section>
+<section id="servicos-crescimento" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">Serviços de crescimento</h2>
+<p class="sub">Escolha uma opção de divulgação. Os números abaixo são metas de alcance estimadas, não uma promessa de seguidores recebidos.</p>
+<div class="grid">
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 100</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 3,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 100 — R$ 3,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 200</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 4,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 200 — R$ 4,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 300</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 6,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 300 — R$ 6,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 400</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 8,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 400 — R$ 8,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 500</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 10,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 500 — R$ 10,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 600</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 12,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 600 — R$ 12,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 700</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 14,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 700 — R$ 14,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 800</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 16,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 800 — R$ 16,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 900</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 18,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 900 — R$ 18,00')">🛒 Comprar</button></article>
+<article class="card"><div class="icon">📣</div><h3>Divulgação — meta 1.000</h3><p>Serviço de divulgação e orientação para ampliar a descoberta do perfil. Resultado não garantido.</p><div class="price">R$ 20,00</div><button class="btn" onclick="add('Divulgação — meta de alcance 1.000 — R$ 20,00')">🛒 Comprar</button></article>
+</div>
+<p class="notice" style="margin-top:18px">A Gabriel Store não vende seguidores artificiais, bots ou contas falsas. Alcance e crescimento variam; nenhuma quantidade de novos seguidores é garantida.</p>
+</div></section>
+
+<section id="curtidas" class="page" hidden>
+  <div class="wrap">
+    <a class="btn back" href="#inicio">← Voltar à página inicial</a>
+    <h2 class="section-title">❤️ Divulgação para publicações</h2>
+    <p class="sub">Escolha uma opção de divulgação para ajudar mais pessoas a descobrir sua publicação.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">❤️</div><h3>Divulgação — nível 100</h3><p>Divulgação de publicação. O número é uma referência de alcance estimado, não uma promessa de curtidas.</p><div class="price">R$ 3,00</div><button class="btn" onclick="add('Divulgação para publicação — nível 100 — R$ 3,00')">🛒 Comprar</button></article>
+      <article class="card"><div class="icon">❤️</div><h3>Divulgação — nível 200</h3><p>Divulgação de publicação. O número é uma referência de alcance estimado, não uma promessa de curtidas.</p><div class="price">R$ 5,00</div><button class="btn" onclick="add('Divulgação para publicação — nível 200 — R$ 5,00')">🛒 Comprar</button></article>
+      <article class="card"><div class="icon">❤️</div><h3>Divulgação — nível 500</h3><p>Divulgação de publicação. O número é uma referência de alcance estimado, não uma promessa de curtidas.</p><div class="price">R$ 10,00</div><button class="btn" onclick="add('Divulgação para publicação — nível 500 — R$ 10,00')">🛒 Comprar</button></article>
+      <article class="card"><div class="icon">❤️</div><h3>Divulgação — nível 1.000</h3><p>Divulgação de publicação. O número é uma referência de alcance estimado, não uma promessa de curtidas.</p><div class="price">R$ 18,00</div><button class="btn" onclick="add('Divulgação para publicação — nível 1.000 — R$ 18,00')">🛒 Comprar</button></article>
+    </div>
+    <p class="notice" style="margin-top:18px">Importante: este serviço é de divulgação legítima. Não fornecemos curtidas artificiais, bots ou números garantidos de curtidas.</p>
+  </div>
+</section>
+
+
+
+<section id="pedidos" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Continuar escolhendo</a><h2 class="section-title">Seu pedido</h2><p class="sub">Confira os serviços e envie sua solicitação por e-mail.</p>
+<div id="cart"><div id="items" class="empty">Seu carrinho está vazio.</div><p id="cartTotal" style="font-size:1.1rem;font-weight:900;margin:12px 0">Total: R$ 0,00</p><form id="orderForm">
+<p class="notice" style="margin:0">🎁 <b>Você só ganha cupom depois de fazer uma compra.</b> Após a confirmação do pagamento, enviaremos o cupom para usar no próximo pedido.</p>
+<div><label for="coupon">Cupom de desconto</label><div style="display:flex;gap:8px"><input id="coupon" placeholder="Digite o cupom" autocomplete="off"><button class="btn" type="button" id="apply">Aplicar</button></div><p class="small" id="couponMsg" role="status" style="margin:6px 0 0"></p></div>
+<div><label for="customer">Seu nome</label><input id="customer" required pattern=".*\S.*" placeholder="Como podemos te chamar?"></div>
+<div><label for="profile">Usuário ou link do Instagram (opcional)</label><input id="profile" placeholder="@seuperfil ou link"></div>
+<div><label for="details">Detalhes do pedido</label><textarea id="details" placeholder="Conte o que você precisa..."></textarea></div>
+<div class="notice"><b>Pagamento por PIX</b><br><p style="margin:8px 0">🕐 Atendemos das 13h às 22h (horário de Brasília). O prazo é de até 1 hora após a confirmação do pagamento, dentro desse horário. Se a hora não terminar até as 22h, ou se o pagamento for feito fora do atendimento, o pedido é entregue até as 14h do próximo período de atendimento.</p>
+<div id="pixPay" hidden><p style="margin:10px 0">Valor a pagar: <b id="pixValue" style="font-size:1.4rem"></b><br><span id="pixWarn"></span></p>
+<textarea id="pixCode" aria-label="PIX Copia e Cola" hidden readonly rows="4" style="word-break:break-all"></textarea>
+<button class="btn" type="button" id="copyCode" style="margin:10px 0;width:100%">📋 Copiar código PIX com o valor</button><span id="codeMsg" role="status" style="display:block"></span>
+<p style="margin:10px 0">No mesmo celular: copie o código e use <b>PIX Copia e Cola</b> no app do banco. Em outra tela, leia o QR Code:</p>
+<div id="qr" style="background:#fff;border-radius:12px;padding:8px;max-width:260px;margin:0 auto 14px"></div></div>
+
+Antes de pagar, confira o nome do recebedor e o valor no aplicativo do banco. Itens sem preço só devem ser pagos depois do orçamento. Depois de pagar, envie o pedido e anexe o comprovante no e-mail. O pedido só começa após a confirmação do pagamento. Nunca envie senha ou código de acesso.</div>
+<label id="pixConfirmWrap" hidden style="display:flex;align-items:flex-start;gap:10px;background:#fff;border:1px solid #cfd1e2;padding:12px;border-radius:10px;cursor:pointer"><input type="checkbox" id="pixConfirm" style="width:auto;margin-top:3px"><span>Confirmo que <b>já fiz o pagamento por PIX</b> e vou anexar o comprovante no e-mail.</span></label>
+<button class="btn" type="button" id="send" style="background:#0f2a43">💜 Já paguei: enviar pedido por e-mail</button>
+<button class="btn" type="button" id="copy" style="background:#333">📋 Copiar pedido</button>
+<div id="orderOut" class="sendbox" hidden></div>
+<p class="small" id="copyMsg" role="status" style="margin:0"></p>
+<button class="btn" type="button" id="newOrder" style="background:#555a6e">🧹 Começar novo pedido</button>
+<p class="small">Ao tocar em um dos botões, seu aplicativo de e-mail abre com o pedido preenchido. Revise e toque em Enviar.</p>
+
+</form></div></div></section>
+<section id="suporte" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">🛟 Suporte e reembolso</h2><p class="sub">E-mail: <b style="user-select:all;overflow-wrap:anywhere">tyuiopgghhjk@gmail.com</b></p><p class="sub">Preencha os dados. Seu aplicativo de e-mail abrirá com a mensagem pronta.</p>
+<p class="notice">Em compras pela internet, você pode desistir em até 7 dias e pedir o dinheiro de volta (art. 49 do Código de Defesa do Consumidor). Para outros problemas, envie sua solicitação para análise.</p>
+<form id="supportForm">
+<div><label for="sType">Tipo de solicitação</label><select id="sType"><option>Suporte</option><option>Reembolso</option></select></div>
+<div><label for="sName">Seu nome</label><input id="sName" required pattern=".*\S.*"></div>
+<div><label for="sId">Número do pedido (se tiver)</label><input id="sId" placeholder="GS-..."></div>
+<div><label for="sOrder">Serviço comprado</label><input id="sOrder" required pattern=".*\S.*" placeholder="Ex.: Edição de Reels"></div>
+<div><label for="sDate">Data do pedido</label><input id="sDate" type="date"></div>
+<div><label for="sText">O que aconteceu?</label><textarea id="sText" required></textarea></div>
+<button class="btn" type="button" id="sendSupport">✉️ Enviar por e-mail</button>
+<div id="supportOut" class="sendbox" hidden></div>
+<p class="small">Revise a mensagem e toque em Enviar no aplicativo de e-mail. Anexe o comprovante do PIX em pedidos de reembolso. Nunca envie senhas ou códigos de acesso.</p>
+</form></div></section>
+<section id="todos" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">🔎 Todos os serviços</h2>
+<div class="filters"><input id="search" type="search" placeholder="Buscar serviços..." aria-label="Buscar serviços"><select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select></div>
+<p class="small" id="found" role="status"></p><div class="grid" id="all"></div></div></section>
+<section id="videos" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">🎬 Vídeos</h2><p class="sub">Toque em Informação para saber o que enviar.</p>
+<div class="grid">
+<article class="card"><div class="icon">✂️</div><h3>Edição para TikTok e Shorts</h3><p>Edição de vídeo vertical com cortes e legendas.</p><details><summary>ℹ️ Informação</summary><p><b>Envie:</b> o vídeo, a duração desejada e o estilo.<br><b>Preço:</b> combinado antes do pagamento.</p></details><button class="btn" onclick="add('Solicitação de orçamento — Edição para TikTok e Shorts')">Solicitar orçamento</button></article>
+<article class="card"><div class="icon">▶️</div><h3>Miniatura para YouTube</h3><p>Capa para deixar seu vídeo identificado.</p><details><summary>ℹ️ Informação</summary><p><b>Envie:</b> título do vídeo e imagens.<br><b>Preço:</b> combinado antes do pagamento.</p></details><button class="btn" onclick="add('Solicitação de orçamento — Miniatura para YouTube')">Solicitar orçamento</button></article></div></div></section>
+<section id="discord" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">💬 Discord</h2><p class="sub">Toque em Informação para saber o que enviar.</p>
+<div class="grid">
+<article class="card"><div class="icon">💬</div><h3>Montagem de servidor no Discord</h3><p>Organização de canais e cargos do seu servidor.</p><details><summary>ℹ️ Informação</summary><p><b>Envie:</b> tema do servidor e canais desejados. Nunca envie sua senha.<br><b>Preço:</b> combinado antes do pagamento.</p></details><button class="btn" onclick="add('Solicitação de orçamento — Montagem de servidor no Discord')">Solicitar orçamento</button></article></div></div></section>
+<section id="roblox" class="page" hidden><div class="wrap"><a class="btn back" href="#inicio">← Voltar à página inicial</a>
+<h2 class="section-title">🎮 Roblox</h2><p class="sub">Escolha a opção disponível.</p>
+<div class="grid">
+<article class="card"><div class="icon">🎮</div><h3>Roblox escripit</h3><p>Opção disponível por R$ 1,00. Enviada após a confirmação do pagamento.</p><div class="price">R$ 1,00</div><button class="btn" onclick="add('Roblox escripit — R$ 1,00')">🛒 Comprar</button></article>
+</div></div></section>
+</main>
+<div id="toast" role="status" aria-live="polite"><span></span><a href="#pedidos">Ver carrinho</a></div>
+<footer><div class="wrap"><a href="#suporte" style="color:#fff;display:block;margin-bottom:8px">Suporte e reembolso</a>© <span id="year"></span> Gabriel Store • Atendimento das 13h às 22h • Pedidos, suporte e reembolso: tyuiopgghhjk@gmail.com</div></footer>
+<script>
+/* QRCode for JavaScript - Copyright (c) 2009 Kazuhiko Arase - licença MIT (http://www.opensource.org/licenses/mit-license.php)
+"QR Code" é marca registrada da DENSO WAVE INCORPORATED */
+window.QRLib=(()=>{const M={};const require=n=>M[n.slice(2)];
+M['QRMode']=(()=>{const module={exports:{}};
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+return module.exports;})();
+M['QRErrorCorrectLevel']=(()=>{const module={exports:{}};
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+return module.exports;})();
+M['QRMaskPattern']=(()=>{const module={exports:{}};
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+return module.exports;})();
+M['QRMath']=(()=>{const module={exports:{}};
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+return module.exports;})();
+M['QRPolynomial']=(()=>{const module={exports:{}};
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+return module.exports;})();
+M['QRBitBuffer']=(()=>{const module={exports:{}};
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+return module.exports;})();
+M['QR8bitByte']=(()=>{const module={exports:{}};
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+return module.exports;})();
+M['QRUtil']=(()=>{const module={exports:{}};
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+return module.exports;})();
+M['QRRSBlock']=(()=>{const module={exports:{}};
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+return module.exports;})();
+M['index']=(()=>{const module={exports:{}};
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+return module.exports;})();
+return {QRCode:M.index,Level:M.QRErrorCorrectLevel};})();
+</script>
+<script>
+// DADOS DO PIX. PIX_NAME: até 25 letras sem acento. PIX_CITY: até 15.
+const PIX_KEY='b99a8ec3-9064-484a-ba8d-ca34cd9efc17', PIX_NAME='GABRIEL STORE', PIX_CITY='BRASIL';
+const EMAIL_SUPORTE='tyuiopgghhjk@gmail.com';
+const EMAIL=EMAIL_SUPORTE;
+const $=q=>document.querySelector(q);
+// ESTOQUE: escreva o nome do produto (igual ao título no site) e a quantidade REAL.
+// Exemplo: const ESTOQUE={'Edição de Reels':3,'Miniatura para YouTube':0};
+// 0 = Esgotado. Produto fora da lista = Disponível. O site não desconta sozinho após a venda.
+const ESTOQUE={};
+const stockKey=item=>Object.keys(ESTOQUE).find(n=>{
+  const b=[...document.querySelectorAll('.card')].find(c=>c.querySelector('h3')?.textContent===n)?.querySelector('button');
+  return b&&b.getAttribute('onclick')===`add('${item}')`;
+});
+// CUPONS: nome do cupom e porcentagem de desconto. Altere aqui.
+const COUPONS={OBRIGADO10:10,BEMVINDO5:5,GABRIEL5:5,VOLTEI5:5,CLIENTE10:10,GS10:10,AMIGO10:10,DISCORD10:10,FREEFIRE10:10,VIP15:15,SUPER15:15,GABRIEL20:20,CUPOM2026:10,CUPOM20:20,GSS2DVY:5,GSM4UPD:5,GSB2UUC:5,GSUKABT:5,GS2RGQK:5,GSUQB7F:5,GSUYUF3:5,GSCG43G:5,GSTBBK4:5,GSPP8FG:5,GSQJN7Y:10,GSDGVNW:10,GSUSENB:10,GSRBN4K:10,GSWCDXD:10,GSRM6TM:10,GSF2S6W:10,GS2JKSH:10,GSKD2ZJ:10,GS8BCAP:10};
+let coupon='';
+// Todos os cupons são de uso único (por navegador).
+const ONCE=Object.keys(COUPONS);
+let used={};
+try{used=JSON.parse(localStorage.getItem('gs-used'))||{};}catch(e){}
+const orderSig=()=>orderId+'|'+cart.join('|');
+const spent=c=>Object.hasOwn(used,c)&&used[c]!==orderSig();
+function markUsed(){
+  if(!ONCE.includes(coupon))return;
+  used[coupon]=orderSig();
+  try{localStorage.setItem('gs-used',JSON.stringify(used));}catch(e){}
+}
+const newId=()=>'GS-'+Date.now().toString(36).toUpperCase();
+let orderId=newId();
+try{orderId=localStorage.getItem('gs-id')||orderId;}catch(e){}
+function route(){
+  const page=document.getElementById(location.hash.slice(1));
+  const active=page&&page.classList.contains('page')?page:null;
+  document.querySelectorAll('.page').forEach(p=>p.hidden=p!==active);
+  document.querySelectorAll('main > :not(.page)').forEach(e=>e.hidden=!!active);
+  if(active&&active.id==='pedidos')document.getElementById('toast').classList.remove('on');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+let cart=[];
+try{const v=JSON.parse(localStorage.getItem('gs-cart'));if(Array.isArray(v))cart=v.filter(x=>typeof x==='string');}catch(e){}
+cart=cart.filter(x=>!x.startsWith('Pacote de teste')&&!/Free Fire|Banner|Foto de perfil personalizada|Capas para destaques|Artes para stories/.test(x));
+let timer;
+function add(name){
+  const k=stockKey(name);
+  if(k&&cart.filter(x=>x===name).length>=ESTOQUE[k]){
+    $('#toast span').textContent=ESTOQUE[k]?'⚠️ Quantidade máxima no carrinho':'⚠️ Produto esgotado';
+    $('#toast').classList.add('on');clearTimeout(timer);timer=setTimeout(()=>$('#toast').classList.remove('on'),3500);return;
+  }
+  cart.push(name);render();
+  $('#toast span').textContent='✅ Adicionado ao carrinho';
+  $('#toast').classList.add('on');
+  clearTimeout(timer);timer=setTimeout(()=>$('#toast').classList.remove('on'),3500);
+}
+function removeItem(i){cart.splice(i,1);if(!cart.length)orderId=newId();render();}
+const hasPrice=n=>/R\$\s*\d/.test(n);
+function getCartTotal(){
+  return cart.reduce((sum,item)=>{
+    const m=item.match(/R\$\s*(\d+(?:\.\d{3})*,\d{2})/);
+    return m?sum+Number(m[1].replace(/\./g,'').replace(',','.')):sum;
+  },0);
+}
+const formatBRL=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function totalText(){
+  const full=getCartTotal(), cents=Math.round(full*100);
+  const off=coupon?Math.round(cents*COUPONS[coupon]/100)/100:0;
+  let t=formatBRL(full-off);
+  if(off)t+=` (cupom ${coupon}: -${formatBRL(off)})`;
+  return t+(cart.some(n=>!hasPrice(n))?' + itens a cotar por e-mail':'');
+}
+function applyCoupon(){
+  const code=$('#coupon').value.trim().toUpperCase();
+  coupon=Object.hasOwn(COUPONS,code)&&!spent(code)?code:'';
+  $('#couponMsg').textContent=!code?'':coupon?`✅ Cupom aplicado: ${COUPONS[coupon]}% nos itens com preço.`:spent(code)?'❌ Esse cupom já foi usado.':'❌ Cupom inválido.';
+  render();
+}
+function orderText(pix){
+  const name=$('#customer').value.trim()||'Não informado';
+  const profile=$('#profile').value.trim()||'Não informado';
+  const details=$('#details').value.trim()||'Nenhum detalhe adicional';
+  return `Olá! Quero fazer este pedido.\n\nPedido: ${orderId}\nNome: ${name}\nInstagram: ${profile}\nServiços:\n- ${cart.join('\n- ')}\n\nTotal: ${totalText()}\nDetalhes: ${details}`+(pix?'\n\nFiz o pagamento por PIX e vou anexar o comprovante.':'');
+}
+async function copyOrder(){
+  if(!cart.length){alert('Adicione pelo menos um serviço ao carrinho.');return;}
+  if(!$('#orderForm').reportValidity())return;
+  const paid=amountDue()>0;
+  if(paid&&!$('#pixConfirm').checked){alert('Faça o pagamento por PIX e marque a caixa de confirmação antes de copiar o pedido.');$('#pixConfirm').focus();return;}
+  const text=orderText(paid);
+  markUsed();
+  try{await navigator.clipboard.writeText(text);$('#copyMsg').textContent='✅ Pedido copiado. Cole no Discord ou no e-mail.';}
+  catch(e){prompt('Copie o pedido:',text);}
+}
+const field=(id,v)=>id+String(v.length).padStart(2,'0')+v;
+function crc16(t){
+  let c=0xFFFF;
+  for(let i=0;i<t.length;i++){c^=t.charCodeAt(i)<<8;for(let j=0;j<8;j++)c=(c&0x8000?(c<<1)^0x1021:c<<1)&0xFFFF;}
+  return c.toString(16).toUpperCase().padStart(4,'0');
+}
+const cleanPixText=(s,max)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9 ]/g,'').trim().slice(0,max)||'LOJA';
+function pixPayload(value,id){
+  const name=cleanPixText(PIX_NAME,25), city=cleanPixText(PIX_CITY,15), key=PIX_KEY.trim();
+  const t=field('00','01')+field('26',field('00','br.gov.bcb.pix')+field('01',key))+field('52','0000')+field('53','986')
+    +field('54',value.toFixed(2))+field('58','BR')+field('59',name)+field('60',city)
+    +field('62',field('05',id.replace(/[^A-Za-z0-9]/g,'').slice(0,25)))+'6304';
+  return t+crc16(t);
+}
+function drawQR(text){
+  const q=new QRLib.QRCode(-1,QRLib.Level.M);q.addData(text);q.make();
+  const n=q.getModuleCount();let d='';
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+4} ${y+4}h1v1h-1z`;
+  $('#qr').innerHTML=`<svg viewBox="0 0 ${n+8} ${n+8}" role="img" aria-label="QR Code do PIX" shape-rendering="crispEdges" style="display:block;width:100%"><path d="${d}" fill="#000"/></svg>`;
+}
+function amountDue(){
+  const cents=Math.round(getCartTotal()*100);
+  return (cents-(coupon?Math.round(cents*COUPONS[coupon]/100):0))/100;
+}
+function updateSendState(){
+  const v=amountDue();
+  const sendBtn=$('#send');
+  const confirmWrap=$('#pixConfirmWrap');
+  const confirmed=$('#pixConfirm').checked;
+  if(!v){
+    confirmWrap.hidden=true;
+    sendBtn.disabled=false;
+    sendBtn.style.background='#0f766e';
+    sendBtn.textContent='✉️ Solicitar orçamento por e-mail';
+  }else{
+    confirmWrap.hidden=false;
+    sendBtn.disabled=!confirmed;
+    sendBtn.style.background='#0f2a43';
+    sendBtn.textContent=confirmed?'💜 Enviar pedido e comprovante por e-mail':'🔒 Faça o PIX e marque a confirmação acima para enviar';
+  }
+}
+function renderPix(){
+  const v=amountDue();
+  $('#pixPay').hidden=!v;$('#codeMsg').textContent='';
+  $('#pixConfirm').checked=false;
+  updateSendState();
+  if(!v){$('#pixCode').value='';$('#qr').textContent='';return;}
+  const code=pixPayload(v,orderId);
+  $('#pixValue').textContent=formatBRL(v);
+  $('#pixWarn').textContent=cart.some(n=>!hasPrice(n))?'Atenção: não inclui os itens sem preço, que serão orçados.':'';
+  $('#pixCode').value=code;drawQR(code);
+}
+let newTimer;
+function resetNewOrder(){clearTimeout(newTimer);const b=$('#newOrder');delete b.dataset.sure;b.textContent='🧹 Começar novo pedido';}
+function newOrder(){
+  const b=$('#newOrder');
+  if(!b.dataset.sure){
+    b.dataset.sure='1';b.textContent='Já enviou o pedido? Toque de novo para limpar';
+    newTimer=setTimeout(resetNewOrder,5000);return;
+  }
+  resetNewOrder();
+  cart=[];coupon='';orderId=newId();
+  $('#coupon').value='';$('#couponMsg').textContent='';$('#details').value='';$('#copyMsg').textContent='';
+  render();
+}
+function render(){
+  if(coupon&&spent(coupon)){coupon='';$('#couponMsg').textContent='❌ Esse cupom já foi usado.';}
+  $('#orderOut').hidden=true;
+  $('#count').textContent=cart.length;
+  const box=$('#items');box.textContent='';
+  if(!cart.length)box.textContent='Seu carrinho está vazio.';
+  cart.forEach((n,i)=>{
+    const line=document.createElement('div');line.className='cartline';
+    const t=document.createElement('span');t.textContent=n;
+    const b=document.createElement('button');b.type='button';b.textContent='Remover';b.onclick=()=>removeItem(i);
+    line.append(t,b);box.append(line);
+  });
+  $('#cartTotal').textContent='Total: '+totalText();
+  try{localStorage.setItem('gs-cart',JSON.stringify(cart));localStorage.setItem('gs-id',orderId);localStorage.setItem('gs-coupon',coupon);}catch(e){}
+  renderPix();
+}
+function showSend(id,subject,body,para=EMAIL){
+  const box=$(id), q=encodeURIComponent;
+  box.innerHTML='<span><b>Falta só um passo:</b> toque em <b>Enviar</b> no Gmail. Se ele não abriu, use um botão abaixo.</span><a class="btn" target="_blank" rel="noopener">Abrir o Gmail</a><a class="btn">Abrir app de e-mail</a><span>Se nenhum abrir, copie o texto abaixo e envie para '+para+'</span><textarea readonly rows="8"></textarea>';
+  const [g,m]=box.querySelectorAll('a');
+  // Android e iPhone: abre o aplicativo do Gmail. Computador: Gmail no navegador.
+  const android=/Android/i.test(navigator.userAgent), ios=/iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if(android)g.href=`intent:${para}?subject=${q(subject)}&body=${q(body)}#Intent;scheme=mailto;package=com.google.android.gm;end`;
+  else if(ios)g.href=`googlegmail:///co?to=${para}&subject=${q(subject)}&body=${q(body)}`;
+  else g.href=`https://mail.google.com/mail/?view=cm&fs=1&to=${para}&su=${q(subject)}&body=${q(body)}`;
+  if(android||ios)g.removeAttribute('target');
+  m.href=`mailto:${para}?subject=${q(subject)}&body=${q(body)}`;
+  box.querySelector('textarea').value=body;
+  box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function sendEmail(){
+  if(!cart.length){alert('Adicione pelo menos um serviço ao carrinho.');return;}
+  if(!$('#orderForm').reportValidity())return;
+  const name=$('#customer').value.trim();
+  if(!name){alert('Informe seu nome antes de continuar.');$('#customer').focus();return;}
+  const paid=amountDue()>0;
+  if(paid&&!$('#pixConfirm').checked){alert('Faça o pagamento por PIX e marque a caixa de confirmação antes de enviar o pedido.');$('#pixConfirm').focus();return;}
+  const subject=(paid?'Pedido pago por PIX ':'Solicitação de orçamento ')+orderId+' - Gabriel Store';
+  const body=orderText(paid);
+  markUsed();
+  showSend('#orderOut',subject,body);
+}
+$('#orderForm').addEventListener('submit',e=>{e.preventDefault();sendEmail();});
+const support=()=>{
+  if(!$('#supportForm').reportValidity())return;
+  const type=$('#sType').value;
+  const date=$('#sDate').value.split('-').reverse().join('/')||'Não informada';
+  const body=`Solicitação: ${type}\nNome: ${$('#sName').value.trim()}\nNúmero do pedido: ${$('#sId').value.trim()||'Não informado'}\nServiço: ${$('#sOrder').value.trim()}\nData do pedido: ${date}\n\nDescrição: ${$('#sText').value.trim()}`;
+  showSend('#supportOut',type+' - Gabriel Store',body,EMAIL_SUPORTE);
+};
+$('#sendSupport').onclick=support;
+$('#supportForm').addEventListener('submit',e=>{e.preventDefault();support();});
+$('#send').onclick=sendEmail;$('#pixConfirm').onchange=updateSendState;
+$('#apply').onclick=applyCoupon;
+$('#coupon').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyCoupon();}});
+$('#coupon').addEventListener('input',()=>{if(coupon){coupon='';$('#couponMsg').textContent='Toque em Aplicar.';render();}});
+$('#copy').onclick=copyOrder;
+function oldCopy(el){
+  el.focus();el.select();el.setSelectionRange(0,el.value.length);
+  try{return document.execCommand('copy');}catch(e){return false;}
+}
+// Copia o texto mesmo com a caixa do código escondida.
+function copyText(text){
+  const t=document.createElement('textarea');
+  t.value=text;t.readOnly=true;
+  t.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px';
+  document.body.append(t);
+  let done=false;
+  const onCopy=e=>{e.clipboardData.setData('text/plain',text);e.preventDefault();done=true;};
+  document.addEventListener('copy',onCopy);
+  t.focus();t.select();t.setSelectionRange(0,text.length);
+  try{document.execCommand('copy');}catch(e){}
+  document.removeEventListener('copy',onCopy);
+  t.remove();
+  return done;
+}
+$('#copyCode').onclick=async()=>{
+  const el=$('#pixCode');
+  let ok=copyText(el.value);
+  if(!ok){try{await navigator.clipboard.writeText(el.value);ok=true;}catch(e){}}
+  if(!ok){el.hidden=false;el.focus();el.select();}
+  $('#codeMsg').textContent=ok?'✅ Código copiado. Cole em PIX Copia e Cola.':'Não foi possível copiar sozinho. Segure o dedo sobre o código, selecione tudo e copie.';
+};
+const plain=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+[['servicos-crescimento','Crescimento'],['curtidas','Divulgar publicações'],['servicos','Conteúdo'],['videos','Vídeos'],['discord','Discord'],['roblox','Roblox']].forEach(([id,label])=>{
+  $('#category').add(new Option(label,id));
+  const h=document.createElement('h3');h.className='group';h.dataset.cat=id;h.textContent=label;$('#all').append(h);
+  document.querySelectorAll('#'+id+' .card').forEach(c=>{
+    const n=c.cloneNode(true), tag=document.createElement('span');
+    tag.className='tag';tag.textContent=label;n.prepend(tag);
+    if(!n.querySelector('.price'))n.querySelector('button').insertAdjacentHTML('beforebegin','<div class="price">Sob orçamento</div>');
+    n.dataset.cat=id;n.dataset.text=plain(n.textContent+' '+label);$('#all').append(n);
+  });
+});
+function filterAll(){
+  const words=plain($('#search').value).split(/\s+/).filter(Boolean), cat=$('#category').value;let total=0;
+  document.querySelectorAll('#all .card').forEach(c=>{
+    const ok=(!cat||c.dataset.cat===cat)&&words.every(w=>c.dataset.text.includes(w));
+    c.hidden=!ok;if(ok)total++;
+  });
+  document.querySelectorAll('#all .group').forEach(h=>h.hidden=!document.querySelector(`#all .card[data-cat="${h.dataset.cat}"]:not([hidden])`));
+  $('#found').textContent=total?total+' serviço(s)':'Nenhum serviço encontrado.';
+}
+$('#search').addEventListener('input',filterAll);$('#category').addEventListener('change',filterAll);filterAll();
+$('#year').textContent=new Date().getFullYear();
+// recupera o cupom aplicado antes de a página recarregar
+try{
+  const c=localStorage.getItem('gs-coupon');
+  if(c&&cart.length&&Object.hasOwn(COUPONS,c)&&!spent(c)){
+    coupon=c;$('#coupon').value=c;$('#couponMsg').textContent=`✅ Cupom aplicado: ${COUPONS[c]}% nos itens com preço.`;
+  }
+}catch(e){}
+$('#newOrder').onclick=newOrder;
+document.querySelectorAll('.card').forEach(c=>{
+  const b=c.querySelector('button'), n=c.querySelector('h3')?.textContent;
+  if(!b||!n)return;
+  const limited=Object.hasOwn(ESTOQUE,n), q=ESTOQUE[n], s=document.createElement('p');
+  s.className='estoque'+(limited&&!q?' fora':'');
+  s.textContent=!limited?'● Disponível':q>0?`● Restam ${q}`:'● Esgotado';
+  const t=document.createElement('p');t.className='prazo';
+  t.textContent='⏱ Prazo: até 1 hora após a confirmação do pagamento, no atendimento das 13h às 22h';
+  b.before(t,s);
+  if(limited&&!q){b.disabled=true;b.textContent='Esgotado';}
+});
+// tira do carrinho o que passou do estoque
+cart=cart.filter((x,i)=>{const k=stockKey(x);return !k||cart.slice(0,i).filter(y=>y===x).length<ESTOQUE[k];});
+render();route();
+</script>
+</body></html>
